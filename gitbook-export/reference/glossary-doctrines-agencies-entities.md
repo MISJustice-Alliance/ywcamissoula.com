@@ -82,6 +82,14 @@ See also:
 
 * [YWCA of Missoula's Role in First Amendment Violations Against Mr Nuno (2018-2025)](https://www.ywcaofmissoula.com/montana-legal-cases/ywca-of-missoulas-role-in-first-amendment-violations-against-mr-nuno-2018-2025)
 
+#### Right to know (Montana)
+
+Article II, Section 9 of the Montana Constitution. It protects the right to examine public documents unless the demand of individual privacy clearly exceeds the merits of public disclosure. Courts weigh the two case by case.
+
+See also:
+
+* [The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation](../research-reports-legal-advocacy-and-analysis/missoula-municipal-court-judges-crosby-report-right-to-know-lawsuit.md)
+
 #### Fourth Amendment (search and seizure)
 
 Constitutional protection against unreasonable searches and seizures. In practice, disputes often focus on probable cause, warrant scope/particularity, and reasonableness.
@@ -148,7 +156,15 @@ See also:
 
 #### Missoula County Attorney’s Office
 
-The county prosecutor’s office for Missoula County, Montana.
+The county prosecutor’s office for Missoula County, Montana. It is separate from the City Attorney (Prosecution), below.
+
+#### Missoula City Attorney (Prosecution)
+
+The City of Missoula office that prosecutes misdemeanor cases in Missoula Municipal Court. The City has a separate attorney for civil services. The office is not the Missoula County Attorney’s Office.
+
+See also:
+
+* [The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation](../research-reports-legal-advocacy-and-analysis/missoula-municipal-court-judges-crosby-report-right-to-know-lawsuit.md)
 
 #### Montana DOJ (Department of Justice)
 

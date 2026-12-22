@@ -20,6 +20,7 @@ This hub groups the pages that treat accountability failures as statewide, not m
 * [When a Complaint Closes: What Montana’s Oversight Process Decides—and What It Leaves Unclear](../when-a-complaint-closes.md) — named-case comparison of the Lowney and Tipp disciplinary files and a distinct POST complaint, through November 5, 2026
 * [When 'Time-Barred' and 'Strategy' End the Inquiry: The Duty to Give Reasons](odc-time-bar-strategy-duty-to-give-reasons.md) — named ODC case study; distinguishes threshold dismissal from an explanation of the allegations
 * [A Time Bar, Then 'Strategy': What ODC's Reasons Leave Unanswered](../montana-bar-complaints/odc-time-bar-strategy-reasons-unanswered.md) — dated Tipp/Lowney correspondence follow-up
+* [The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation](missoula-municipal-court-judges-crosby-report-right-to-know-lawsuit.md) — local public-records suit involving the City, not a state agency; includes a state commission's reply that it had no oversight authority
 
 ### Supporting evidence
 

@@ -16,6 +16,7 @@ This section groups the project’s long-form legal research, advocacy briefs, a
 
 * [A Plea for Justice: The Injustice of the Plea Deal System](a-plea-for-justice-the-injustice-of-the-plea-deal-system.md) — research and commentary on detention, trial penalties, false pleas, and the limits of attributed case accounts
 * [Mineral County disclosure disputes, officer qualifications, and the Missoula comparison](mineral-county-disclosure-officer-qualification-missoula-comparison.md) — sources and outcomes for distinct proceedings, with limits on the Nuno analogy.
+* [The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation](missoula-municipal-court-judges-crosby-report-right-to-know-lawsuit.md) — what the complaint alleges, and what the City has said, in a public-records suit against the City
 * [The Dr. Marta Miranda Evaluation Dispute: Records, Review, and Accountability](../a-disputed-evaluation.md) — report accuracy, records access, and Washington/D.C. professional oversight
 
 * [Open Letter to Washington: Unpaid Debt, Unserved Purpose](../open-letter-to-washington-unpaid-debt-unserved-purpose.md)

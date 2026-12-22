@@ -35,6 +35,7 @@
 * [Missoula County Prosecutors Office](research-reports-legal-advocacy-and-analysis/missoula-county-prosecutors-office.md)
   * [SYNTHESIS: §1983 Claims — YWCA & MPD (2012–2025)](SYNTHESIS-1983-Claims-YWCA-MPD-2012-2025.md)
   * [§ 1983 Claims — YWCA Missoula & MPD (2012–2025)](legal-analysis-1983-claims-ywca-mpd-2012-2025.md)
+  * [The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation](research-reports-legal-advocacy-and-analysis/missoula-municipal-court-judges-crosby-report-right-to-know-lawsuit.md)
 * [Institutional Collusion: MPD, County Prosecutors Office, YWCA of Missoula](research-reports-legal-advocacy-and-analysis/institutional-collusion-mpd-county-prosecutors-office-ywca-of-missoula.md)
   * [The Shelter and the Storm: How a Montana Safe Haven Became an Engine of Retaliation](the-shelter-and-the-storm-how-a-montana-safe-haven-became-an-engine-of-retaliation.md)
 * [Montana State Institutional Failures](research-reports-legal-advocacy-and-analysis/montana-state-institutional-failures.md)

@@ -60,6 +60,8 @@ The competing rule is real. ARM 2.21.6612 treats disciplinary-action records res
 
 That authority makes a categorical “no parts are public” position legally significant. It does not mean every page of every complaint file must be released. It does mean that counsel and records requesters should demand a document-by-document constitutional balance, segregation of genuinely private information, redaction where feasible, a withholding log, and judicial review of disputed records. A blanket refusal can conceal whether complaints were consistently investigated, whether similarly situated complainants were treated alike, and whether policymakers had pre-injury notice of recurring violations.
 
+A separate Missoula lawsuit raises the same balancing question for a City-commissioned investigation report: [The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation](missoula-municipal-court-judges-crosby-report-right-to-know-lawsuit.md). It involves different parties and does not bear on the merits of the claims discussed here.
+
 The federal and state theories must still be kept separate. A Montana right-to-know violation does not automatically create a federal § 1983 claim. It can support state-law disclosure litigation, establish the need for preservation and discovery, expose or rebut a *Monell* pattern, and—if a uniform withholding policy and suitable representative exist—present a more coherent common-policy question than a class aggregating unrelated searches, prosecutions, and service complaints.
 
 ### What the oversight report adds—and what remains unproved
