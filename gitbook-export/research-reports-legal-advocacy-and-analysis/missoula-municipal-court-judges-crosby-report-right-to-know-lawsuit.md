@@ -5,6 +5,13 @@ description: >-
   chief prosecutor. The City investigated, summarized, and conditioned the
   report on secrecy. Streano v. City of Missoula tests whether Montana's
   right to know means anything when the complainants sit on the bench.
+tags:
+  - Montana
+  - Missoula
+  - Right to Know
+  - Public Records
+  - Municipal Court
+  - Government Transparency
 ---
 
 # The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation
@@ -13,11 +20,7 @@ description: >-
 
 *This page states the record as it stands on December 21, 2026, from the materials available on that date. This matter will be monitored and this page updated as new materials become available.*
 
-> Disclaimer: This page is a synthesis and analysis layer. Verify claims against primary records, filings, and source packets before relying on it.
->
-> Record-first navigation remains the authoritative source of truth.
->
-> Published by MISJustice Alliance, which is not affiliated with YWCA of Missoula. Record types, independence, and corrections: [About this site](https://www.ywcaofmissoula.com/overview/about-this-site-publisher-and-corrections).
+{% include "../.gitbook/includes/analysis-page-disclaimer-seo-geo-standard.md" %}
 
 {% hint style="warning" %}
 **City prosecutor, not county prosecutor.** This case concerns the *City Attorney (Prosecution)*, which prosecutes misdemeanors in Missoula Municipal Court. It is separate from the *Missoula County Attorney's Office*. The County Attorney's Office, the Missoula Police Department, and YWCA of Missoula are not parties, and this complaint alleges no wrongdoing by them. This is a public-records lawsuit, not a criminal or disciplinary case against anyone. Facts below are attributed to their source — the plaintiffs' complaint, the City positions recounted in it, and published reporting. The full Crosby report is not public and is not quoted here.
@@ -131,8 +134,8 @@ Three judges refused to sign. That refusal is already the most important public 
 
 **Reporting**
 
-* Griffen Smith, *After Missoula Municipal Court sued top city prosecutor, summary report finds 'distrust'*, *Missoulian* (Dec. 21, 2026). Headline and published excerpt only.
-* KPAX report on the filing (July 1, 2026); KGRZ report on the split of the City Attorney's Office (May 22, 2024).
+* Griffen Smith, [*After Missoula Municipal Court sued top city prosecutor, summary report finds 'distrust'*](https://missoulian.com/news/local/government-politics/article_a06f4d75-d0be-45b6-876a-2472099c22a4.html), *Missoulian* (Dec. 21, 2026). Headline and published excerpt only.
+* [KPAX report on the filing](https://www.kpax.com/news/missoula-municipal-court-judges-file-legal-complaint-against-mayor-andrea-davis-and-the-city-attorney) (July 1, 2026); [KGRZ report on the split of the City Attorney's Office](https://kgrzmissoula.com/ixp/119/p/splits-city-attorney-office/) (May 22, 2024).
 
 ## Related Pages
 
@@ -144,6 +147,9 @@ Three judges refused to sign. That refusal is already the most important public 
 * [Institutional Willful Blindness: Pattern Analysis](../institutional-willful-blindness-pattern-analysis.md)
 * [Glossary](../reference/glossary-doctrines-agencies-entities.md)
 * [Sources & record index](../overview/sources-and-record-index.md)
+* [Research Reports, Legal Advocacy, and Analysis — Overview](README.md)
+
+{% include "../.gitbook/includes/related-links-global (1).md" %}
 
 ***
 
