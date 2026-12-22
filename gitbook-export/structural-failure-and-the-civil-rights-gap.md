@@ -367,7 +367,7 @@ Accordingly, the legal tools already exist: § 1983, *Brady*, *Monell*, the Firs
 ***
 
 *"No individual stands alone against institutional abuse of power."*
-**MISJustice Alliance** | misjusticealliance.org | ywcaofmissoula.com
+**MISJustice Alliance** | ywcaofmissoula.com
 
 *This document is for legal advocacy, civil-rights accountability, and public-interest education. It is not legal advice and does not constitute an attorney-client relationship. All outputs are flagged for human review before external submission.*
 

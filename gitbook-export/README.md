@@ -35,7 +35,7 @@ Start with the **Verify first** links, then use the hubs and datasets below.
 ### Share your experience
 
 {% hint style="info" %}
-If you believe you have experienced misconduct or civil-rights abuses connected to actions by the Missoula Police Department, the Missoula County Prosecutor's Office, or YWCA of Missoula, we encourage you to contact **MISJustice Alliance** at [outreach@misjusticealliance.org](mailto:outreach@misjusticealliance.org) or [misjusticealliance@proton.me](mailto:misjusticealliance@proton.me). Your account may help identify patterns and guide further research. Please avoid sending sensitive personal records in an initial email; ask about a safer way to share them first. Contacting us does not create an attorney-client relationship or guarantee an investigation or legal assistance. This independent site is not operated by YWCA of Missoula.
+If you believe you have experienced misconduct or civil-rights abuses connected to actions by the Missoula Police Department, the Missoula County Prosecutor's Office, or YWCA of Missoula, we encourage you to contact **MISJustice Alliance** at [misjusticealliance@proton.me](mailto:misjusticealliance@proton.me). Your account may help identify patterns and guide further research. Please avoid sending sensitive personal records in an initial email; ask about a safer way to share them first. Contacting us does not create an attorney-client relationship or guarantee an investigation or legal assistance. This independent site is not operated by YWCA of Missoula.
 {% endhint %}
 
 {% include ".gitbook/includes/analysis-page-disclaimer-seo-geo-standard.md" %}
@@ -253,7 +253,7 @@ See the detailed evidence ledger at [Damages Evidence: Quantified and Non-Econom
 
 _Documentation compiled for legal advocacy, civil-rights accountability, and investigative review._
 
-_All published reports and publicly available evidence can be found at:_ [_https://misjusticealliance.org/cases_](https://misjusticealliance.org/cases)
+_All published reports and publicly available evidence can be found at:_ [_Sources & record index_](https://www.ywcaofmissoula.com/overview/sources-and-record-index)
 
 ### Related
 

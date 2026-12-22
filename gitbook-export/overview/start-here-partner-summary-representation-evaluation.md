@@ -140,7 +140,7 @@ Pool accounts will be prepared as sworn evidence. In [*Cohodes v. Cohodes*, 2026
 
 ## Next step
 
-Write to [contact@misjusticealliance.org](mailto:contact@misjusticealliance.org), confirm that you have cleared conflicts (Bryan C. Tipp and his firm, the City of Missoula / Missoula Police Department, the Missoula County Prosecutor's Office, and the YWCA of Missoula), and say which track you will evaluate. Please do not send confidential details in a first message.
+Write to [misjusticealliance@proton.me](mailto:misjusticealliance@proton.me), confirm that you have cleared conflicts (Bryan C. Tipp and his firm, the City of Missoula / Missoula Police Department, the Missoula County Prosecutor's Office, and the YWCA of Missoula), and say which track you will evaluate. Please do not send confidential details in a first message.
 
 After clearance, I will send an indexed chronology, a document index, available supporting records, and the damages worksheet when reconciled, through a secure channel of the firm's choosing. No other individual's identifying details are shared without that person's consent. Reading this page or writing to me creates no attorney-client relationship.
 

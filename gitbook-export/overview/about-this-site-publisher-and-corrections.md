@@ -41,7 +41,7 @@ Unless a page cites a court order or an adjudicated finding, statements about mi
 
 ## Corrections and contact
 
-If a page is wrong, incomplete, or out of date, email **[contact@misjusticealliance.org](mailto:contact@misjusticealliance.org)**. Include:
+If a page is wrong, incomplete, or out of date, email **[misjusticealliance@proton.me](mailto:misjusticealliance@proton.me)**. Include:
 
 1. The page URL.
 2. The statement that you think is wrong.

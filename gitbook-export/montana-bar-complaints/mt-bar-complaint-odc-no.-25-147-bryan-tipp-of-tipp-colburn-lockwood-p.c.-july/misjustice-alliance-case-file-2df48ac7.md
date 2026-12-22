@@ -18,7 +18,6 @@ This page is a stable internal index for the published external case file **2df4
 
 ### Verify first (primary artifacts)
 
-* External case portal (canonical public entry): https://misjusticealliance.org/cases/2df48ac7-423e-498d-bc79-e58e63233d06
 * Bar-complaint index: [ODC 25-147 (Bryan Tipp) — Montana Bar Complaint index](https://www.ywcaofmissoula.com/montana-bar-complaints/odc-25-147-bryan-tipp-montana-bar-complaint-index)
 * Related dataset landing page: [Dataset: Bryan Tipp alleged legal malpractice (2017–2025)](https://www.ywcaofmissoula.com/datasets/dataset-bryan-tipp-alleged-legal-malpractice-2017-2025)
 * Canonical source list: [Sources & record index](https://www.ywcaofmissoula.com/overview/sources-and-record-index)
@@ -29,10 +28,6 @@ This page is a stable internal index for the published external case file **2df4
 * **Case ID:** CR-2025-003
 * **Caption:** Victim of Legal Malpractice v. Tipp Coburn & Lockwood, P.C.
 * **Case facts (summary):** Legal malpractice case alleging catastrophic professional negligence by Bryan C. Tipp during an \~18‑month period, including refusal to provide civil-rights advocacy, failure to advise on statutes of limitation, and failure to investigate apparent police/prosecutor misconduct, allegedly causing expiration of civil claims valued at $6.4–8.4M.
-
-### Embedded view
-
-{% embed url="https://misjusticealliance.org/cases/2df48ac7-423e-498d-bc79-e58e63233d06" %}
 
 ### ODC 25-147 core filings (external)
 
