@@ -54,7 +54,7 @@ A visual timeline of the underlying record — pre-representation background, th
 
 ### Verify first (primary artifacts)
 
-* External dossier portal (canonical public entry): https://misjusticealliance.org/cases/2df48ac7-423e-498d-bc79-e58e63233d06
+* Case file: [MISJustice Alliance case file 2df48ac7](https://www.ywcaofmissoula.com/montana-bar-complaints/mt-bar-complaint-odc-no.-25-147-bryan-tipp-of-tipp-colburn-lockwood-p.c.-july/misjustice-alliance-case-file-2df48ac7)
 * Dataset landing page: [Dataset: Bryan Tipp alleged legal malpractice (2017–2025)](https://www.ywcaofmissoula.com/datasets/dataset-bryan-tipp-alleged-legal-malpractice-2017-2025)
 * Malpractice analysis (context): [Bryan Tipp malpractice (2017–2025)](https://www.ywcaofmissoula.com/montana-legal-cases/2017-2025-bryan-tipps-malpractice-its-devastating-impact-on-civil-rights-account)
 * Canonical source list: [Sources & record index](https://www.ywcaofmissoula.com/overview/sources-and-record-index)

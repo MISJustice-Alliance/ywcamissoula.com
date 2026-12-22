@@ -83,7 +83,7 @@ These are crawlable “one URL per record set” hubs:
 
 **Victims of Institutional Misconduct v. YWCA of Missoula et al.**
 
-External case page: [https://misjusticealliance.org/cases/d81209a2-206a-426b-a1e6-270169b45d6c](https://misjusticealliance.org/cases/d81209a2-206a-426b-a1e6-270169b45d6c)
+Case file: [MISJustice Alliance case file d81209a2](https://www.ywcaofmissoula.com/additional-evidence-and-documentation/missoula-1983-misconduct-mpd-prosecutors-ywca-of-missoula-expanded-history/evidence-related-to-civil-rights-violations-of-mr-nuno-2015-2025/misjustice-alliance-case-file-d81209a2)
 
 Core internal indexes:
 
@@ -105,7 +105,7 @@ High-signal packets (direct links):
 
 **Victim of Prosecutorial Misconduct v. Various State Actors — Montana & Washington**
 
-External case page: [https://misjusticealliance.org/cases/daf82b62-28a3-4f15-aebc-e1ec257d83ab](https://misjusticealliance.org/cases/daf82b62-28a3-4f15-aebc-e1ec257d83ab)
+Case file: [MISJustice Alliance case file daf82b62](https://www.ywcaofmissoula.com/additional-evidence-and-documentation/missoula-1983-misconduct-mpd-prosecutors-ywca-of-missoula-expanded-history/evidence-related-to-civil-rights-violations-of-mr-nuno-2015-2025/misjustice-alliance-case-file-daf82b62)
 
 Core internal indexes:
 
@@ -134,7 +134,7 @@ High-signal packets (direct links):
 
 **Victim of Legal Malpractice v. Tipp Coburn & Lockwood, P.C.**
 
-External case page: [https://misjusticealliance.org/cases/2df48ac7-423e-498d-bc79-e58e63233d06](https://misjusticealliance.org/cases/2df48ac7-423e-498d-bc79-e58e63233d06)
+Case file: [MISJustice Alliance case file 2df48ac7](https://www.ywcaofmissoula.com/montana-bar-complaints/mt-bar-complaint-odc-no.-25-147-bryan-tipp-of-tipp-colburn-lockwood-p.c.-july/misjustice-alliance-case-file-2df48ac7)
 
 Core internal indexes:
 

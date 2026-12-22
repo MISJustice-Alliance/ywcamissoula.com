@@ -84,7 +84,7 @@ Core remedy themes used across the YWCA pages:
 Use these when you need a stable, citable “packet” link.
 
 * Index: [CR-2025-001 — Case files index](https://www.ywcaofmissoula.com/additional-evidence-and-documentation/missoula-1983-misconduct-mpd-prosecutors-ywca-of-missoula-expanded-history/evidence-related-to-civil-rights-violations-of-mr-nuno-2015-2025/cr-2025-001-case-files-index)
-* External case file portal: [https://misjusticealliance.org/cases/d81209a2-206a-426b-a1e6-270169b45d6c](https://misjusticealliance.org/cases/d81209a2-206a-426b-a1e6-270169b45d6c)
+* Case file: [MISJustice Alliance case file d81209a2](https://www.ywcaofmissoula.com/additional-evidence-and-documentation/missoula-1983-misconduct-mpd-prosecutors-ywca-of-missoula-expanded-history/evidence-related-to-civil-rights-violations-of-mr-nuno-2015-2025/misjustice-alliance-case-file-d81209a2)
 * Key filings:
   * [YWCA institutional RICO dossier (2012–2025)](https://cr-2025-001-other-4_misjusticealliance.arweave.net/)
   * [YWCA expanded evidence compilation (2012–2025)](https://cr-2025-001-other-3_misjusticealliance.arweave.net/)

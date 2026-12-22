@@ -34,7 +34,7 @@ Even if present in a record, redact unless clearly public and necessary.
 
 ### CR-2025-001 core packets (public links)
 
-* External case file portal: [https://misjusticealliance.org/cases/d81209a2-206a-426b-a1e6-270169b45d6c](https://misjusticealliance.org/cases/d81209a2-206a-426b-a1e6-270169b45d6c)
+* Case file: [MISJustice Alliance case file d81209a2](https://www.ywcaofmissoula.com/additional-evidence-and-documentation/missoula-1983-misconduct-mpd-prosecutors-ywca-of-missoula-expanded-history/evidence-related-to-civil-rights-violations-of-mr-nuno-2015-2025/misjustice-alliance-case-file-d81209a2)
 * [YWCA institutional RICO dossier (2012–2025)](https://cr-2025-001-other-4_misjusticealliance.arweave.net/)
 * [YWCA expanded evidence compilation (2012–2025)](https://cr-2025-001-other-3_misjusticealliance.arweave.net/)
 * [Nuno case summary — criminal referral](https://cr-2025-001-brief-2_misjusticealliance.arweave.net/)
