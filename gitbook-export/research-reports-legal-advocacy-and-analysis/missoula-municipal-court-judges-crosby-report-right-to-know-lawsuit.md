@@ -3,8 +3,7 @@ title: "The Report They Were Not Allowed to Read: Missoula's Judges Sue for the 
 description: >-
   Three elected Missoula Municipal Court judges asked the City to manage its
   chief prosecutor. The City investigated, summarized, and conditioned the
-  report on secrecy. Streano v. City of Missoula tests whether Montana's
-  right to know means anything when the complainants sit on the bench.
+  report on secrecy.
 tags:
   - Montana
   - Missoula
