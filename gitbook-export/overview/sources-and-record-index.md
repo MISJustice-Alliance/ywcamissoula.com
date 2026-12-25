@@ -288,6 +288,7 @@ Key external bibliography packet:
 
 ### Research Reports, Legal Advocacy, and Analysis
 
+* [Nobody Is Counting Montana's Jail Dead](../research-reports-legal-advocacy-and-analysis/nobody-is-counting-montanas-jail-dead.md) — Montana's DCRA implementation plan, custody-death research, reporting and coroner inquiry statute
 * [A Plea for Justice: The Injustice of the Plea Deal System](../research-reports-legal-advocacy-and-analysis/a-plea-for-justice-the-injustice-of-the-plea-deal-system.md) — research article with numbered primary authorities, official statistics, empirical studies, and a separately identified unpublished conversational source
 * [The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation](../research-reports-legal-advocacy-and-analysis/missoula-municipal-court-judges-crosby-report-right-to-know-lawsuit.md) — complaint pinpoints and cited Montana authorities for *Streano v. City of Missoula*, DV-32-2026-0000721-DK
 * [Open Letter to Washington: Unpaid Debt, Unserved Purpose](../open-letter-to-washington-unpaid-debt-unserved-purpose.md)
