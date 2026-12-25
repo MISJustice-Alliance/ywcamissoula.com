@@ -44,7 +44,7 @@
   * [When a Disciplinary Complaint Closes: Transparency, Evidence, and Public Understanding](transparency-and-public-understanding-attorney-discipline.md)
   * [When a Complaint Closes: What Montana’s Oversight Process Decides—and What It Leaves Unclear](when-a-complaint-closes.md)
   * [When 'Time-Barred' and 'Strategy' End the Inquiry: The Duty to Give Reasons](research-reports-legal-advocacy-and-analysis/odc-time-bar-strategy-duty-to-give-reasons.md)
-  * [Nobody Is Counting Montana's Jail Dead](research-reports-legal-advocacy-and-analysis/nobody-is-counting-montanas-jail-dead.md)
+  * [Nobody Is Counting Montana's Jail Deaths](research-reports-legal-advocacy-and-analysis/nobody-is-counting-montanas-jail-dead.md)
 * [DOJ Investigation of Missoula County Institutional Failure (2012-2014)](research-reports-legal-advocacy-and-analysis/doj-investigation-of-missoula-county-institutional-failure-2012-2014.md)
   * [Remembering When: Missoula rape-capital era](remembering-when-mpd,-county-prosecutors,-and-the-ywca-allowed-missoula-to-becom.md)
   * [Kirsten Pabst DOJ oversight and Jordan Johnson hub](research-reports-legal-advocacy-and-analysis/doj-investigation-of-missoula-county-institutional-failure-2012-2014/kirsten-pabst-doj-oversight-and-jordan-johnson/README.md)
