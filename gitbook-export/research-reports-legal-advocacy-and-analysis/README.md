@@ -14,7 +14,7 @@ This section groups the project’s long-form legal research, advocacy briefs, a
 
 ### Featured report
 
-* [Nobody Is Counting Montana's Jail Dead](nobody-is-counting-montanas-jail-dead.md) — commentary on county-jail death reporting and independent oversight in Montana
+* [Nobody Is Counting Montana's Jail Deaths](nobody-is-counting-montanas-jail-dead.md) — commentary on county-jail death reporting and independent oversight in Montana
 * [A Plea for Justice: The Injustice of the Plea Deal System](a-plea-for-justice-the-injustice-of-the-plea-deal-system.md) — research and commentary on detention, trial penalties, false pleas, and the limits of attributed case accounts
 * [Mineral County disclosure disputes, officer qualifications, and the Missoula comparison](mineral-county-disclosure-officer-qualification-missoula-comparison.md) — sources and outcomes for distinct proceedings, with limits on the Nuno analogy.
 * [The Report They Were Not Allowed to Read: Missoula's Judges Sue for the Crosby Investigation](missoula-municipal-court-judges-crosby-report-right-to-know-lawsuit.md) — what the complaint alleges, and what the City has said, in a public-records suit against the City
